@@ -1,4 +1,5 @@
 ## Reading Comprehension: The bAbI Dataset
+### Keras Implementation
 ![Text Understanding Keras Implementation Accuracy Table](https://vankata.tech/research/kerasBABI.png)
 
 **Unitary - 199 recurrent parameters**
@@ -7,6 +8,7 @@
 * Tests conducted on NVIDIA GTX 940M GPU (384 CUDA cores, 2GB GDDR3 Memory, 953.9 GFLOPS)
 * Updated on 02/23/2018
 
+### DNC Implementation
 ![Text Understanding DNC Implementation Accuracy Table](https://vankata.tech/research/dncBABI.png)
 
 **Unitary - 256 recurrent parameters**
