@@ -19,8 +19,8 @@
 ## Speech Recognition
 ![Speech Recognition Accuracy Graph](https://vankata.tech/research/graphSpeechAccuracy.jpg)
 ![Speech Recognition Cross Entropy Graph](https://vankata.tech/research/graphSpeechCrossEntropy.jpg)
-* Tests conducted on NVIDIA GTX 940M GPU (384 CUDA cores, 2GB GDDR3 Memory, 953.9 GFLOPS)
-* Updated on 11/15/2017
+* Tests conducted on NVIDIA DGX-1
+* Updated on 04/09/2018
 ## Cryptoanalysis
 ![Autokey Decryption Accuracy Graph](https://vankata.tech/research/graphAutokeyAccTh.jpg)
 ![Autokey Decryption Cross Entropy Graph](https://vankata.tech/research/graphAutokeyLossTh.jpg)
