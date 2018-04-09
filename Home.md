@@ -17,8 +17,8 @@
 * Tests conducted on NVIDIA GTX 1080 Ti GPU (3584 CUDA cores, 11GB GDDR5X Memory, 11.3 TFLOPS)
 * Updated on 07/29/2017
 ## Speech Recognition
-![Speech Recognition Accuracy Graph](https://vankata.tech/research/graphSpeechAccuracy.jpg)
-![Speech Recognition Cross Entropy Graph](https://vankata.tech/research/graphSpeechCrossEntropy.jpg)
+![Speech Recognition Accuracy Graph](https://vankata.tech/research/graphSpeechAccuracy.png)
+![Speech Recognition Cross Entropy Graph](https://vankata.tech/research/graphSpeechCrossEntropy.png)
 * Tests conducted on NVIDIA DGX-1
 * Updated on 04/09/2018
 ## Cryptoanalysis
